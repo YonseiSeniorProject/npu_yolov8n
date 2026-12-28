@@ -34,7 +34,7 @@ python download_dataset.py
 └── npu_yolov8n/
     ├── data/                # Dataset loading and preprocessing
     ├── models/              # Model definitions and QAT/NPU related utilities
-    ├── pruning/             # Model pruning (not implemented yet)
+    ├── pruning/             # Model pruning (not implemented yet; experimental code available in notebooks/)
     ├── training/            # Training and QAT logic
     └── utils/               # Common utilities
 ```
